@@ -1,0 +1,10 @@
+// Copyright 2026 The LineageOS Project
+// SPDX-License-Identifier: Apache-2.0
+
+aconfig_values {
+    name: "aconfig-values-lineage-cp2a-android.service.personalcontext-all",
+    package: "android.service.personalcontext",
+    srcs: [
+        "*_flag_values.textproto",
+    ],
+}
