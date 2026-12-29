@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.mmd.flags"
+  name: "mmd_enabled"
+  state: DISABLED
+  permission: READ_ONLY
+}
